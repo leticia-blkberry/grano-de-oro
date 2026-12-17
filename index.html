@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Granero y Veterinaria El Grano de Oro</title>
+<meta name="description" content="Granero y Veterinaria El Grano de Oro en Tijuana, B.C. Desde 1993: atención veterinaria, medicamentos, accesorios y alimento para especies pequeñas y mayores.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+  --gold:light-dark(#f2b428,#e0a21a);
+  --gold-2:light-dark(#ffd76a,#b98314);
+  --bg:light-dark(#ffffff,#1c140c);
+  --soft:light-dark(#fff6dc,#2a1f13);
+  --ink:light-dark(#2b1a0b,#fbf1dc);
+  --muted:light-dark(#6b5236,#d8c3a0);
+  --brown:#3a230f;
+  --red:light-dark(#b8261e,#ef5a4c);
+  --line:light-dark(#ecdcb8,#4a3826)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(36px,6vw,58px)}
+h2{font-size:clamp(30px,4.4vw,44px)}
+h3{font-size:22px}
+p{margin:0 0 1em;max-width:66ch}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+section{padding:clamp(56px,8vw,96px) 0}
+.btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--brown)}
+.btn.main{background:var(--red);color:#fff;border-color:var(--red)}
+.btn.alt{background:transparent;color:var(--brown)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:var(--brown);color:#fbf1dc}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Alfa Slab One",serif;font-size:19px;color:#ffd76a}
+.logo svg{flex:none}
+nav{display:flex;gap:4px;flex-wrap:wrap;overflow-x:auto}
+nav a{padding:10px 12px;text-decoration:none;font-weight:700;font-size:15px;border-radius:8px;flex:none}
+nav a:hover{background:#ffffff1a}
+@media(max-width:760px){nav{width:100%;flex-wrap:nowrap;padding-bottom:8px}header .wrap{padding-top:8px}}
+
+/* hero */
+.hero{background:var(--gold);color:var(--brown);padding:clamp(40px,6vw,72px) 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:end}
+.hero .copy{padding-bottom:clamp(40px,6vw,80px)}
+.hero p.lead{font-size:clamp(18px,2vw,21px);font-weight:600}
+.hero .since{display:inline-block;font-weight:800;background:var(--brown);color:#ffd76a;padding:6px 14px;border-radius:999px;margin-bottom:18px;font-size:15px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero svg.scene{width:100%;height:auto;display:block}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .copy{padding-bottom:0}}
+
+/* facts strip */
+.facts{background:var(--brown);color:#fbf1dc;padding:28px 0}
+.facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+.facts b{display:block;font-family:"Alfa Slab One",serif;font-weight:400;font-size:34px;color:#ffd76a;line-height:1.1}
+
+/* services */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px;margin-top:32px}
+.card{background:var(--soft);border-radius:18px;padding:26px}
+.card svg{width:56px;height:56px;margin-bottom:12px}
+.card p{color:var(--muted);margin:0}
+
+/* species */
+.species{background:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:28px;margin-top:32px}
+.panel{background:var(--bg);border-radius:20px;padding:28px;border:2px solid var(--line)}
+.panel ul{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.panel li{background:var(--gold);color:var(--brown);font-weight:800;padding:8px 14px;border-radius:999px;font-size:15px}
+.panel.big li{background:var(--brown);color:#ffd76a}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.about .stamp{background:var(--red);color:#fff;border-radius:24px;padding:36px;text-align:center}
+.about .stamp b{display:block;font-family:"Alfa Slab One",serif;font-weight:400;font-size:clamp(64px,10vw,110px);line-height:1}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* branches */
+.branches{background:var(--gold);color:var(--brown)}
+.branches .grid .card{background:#fffaf0;color:var(--brown)}
+.branches .card p{color:#5a4128}
+.branches .card a.map{display:inline-block;margin-top:14px;font-weight:800}
+.tag{display:inline-block;font-size:13px;font-weight:800;background:var(--brown);color:#ffd76a;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.note{font-size:14px;margin-top:22px;opacity:.85}
+
+/* hours + contact */
+.contact .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px}
+table{width:100%;border-collapse:collapse;margin-top:10px}
+td{padding:12px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:end;font-weight:800}
+.phones{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+.phones a{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;min-height:56px;padding:12px 18px;background:var(--soft);border-radius:14px;text-decoration:none;font-weight:800;font-size:18px}
+.phones small{font-weight:600;color:var(--muted);font-size:14px}
+
+footer{background:var(--brown);color:#e9d8b6;padding:40px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer a{color:#ffd76a;font-weight:800}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="El Grano de Oro, inicio">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#f2b428"/><path d="M20 33V12" stroke="#3a230f" stroke-width="2.4" stroke-linecap="round"/><g fill="#3a230f"><ellipse cx="15.5" cy="15" rx="3" ry="5" transform="rotate(-30 15.5 15)"/><ellipse cx="24.5" cy="15" rx="3" ry="5" transform="rotate(30 24.5 15)"/><ellipse cx="15.5" cy="22" rx="3" ry="5" transform="rotate(-30 15.5 22)"/><ellipse cx="24.5" cy="22" rx="3" ry="5" transform="rotate(30 24.5 22)"/><ellipse cx="20" cy="9" rx="2.6" ry="4.4"/></g></svg>
+      El Grano de Oro
+    </a>
+    <nav aria-label="Secciones">
+      <a href="#servicios">Servicios</a>
+      <a href="#especies">Especies</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#sucursales">Sucursales</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap">
+    <div class="copy">
+      <span class="since">Tijuana, B.C. · desde 1993</span>
+      <h1>Granero y Veterinaria El Grano de Oro</h1>
+      <p class="lead">Cuidamos el bienestar de tus animales con atención veterinaria y todo lo que necesitan: medicamentos, accesorios y alimento para especies pequeñas y mayores.</p>
+      <div class="ctas">
+        <a class="btn main" href="#contacto">Llámanos</a>
+        <a class="btn alt" href="#sucursales">Ver sucursales</a>
+      </div>
+    </div>
+    <svg class="scene" viewBox="0 0 640 460" role="img" aria-label="Ilustración de un granero rojo con costales de alimento, un caballo, un perro y un gato entre espigas de trigo">
+      <circle cx="510" cy="110" r="70" fill="#ffd76a"/>
+      <path d="M0 330 Q160 270 320 310 T640 290 V460 H0Z" fill="#d18f12"/>
+      <!-- barn -->
+      <g>
+        <path d="M170 170 L300 90 L430 170 V380 H170Z" fill="#b8261e"/>
+        <path d="M150 182 L300 80 L450 182" fill="none" stroke="#3a230f" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="262" y="140" width="76" height="48" fill="#fff6dc" stroke="#3a230f" stroke-width="6"/>
+        <path d="M262 140 L338 188 M338 140 L262 188" stroke="#3a230f" stroke-width="5"/>
+        <rect x="236" y="250" width="128" height="130" fill="#fff6dc" stroke="#3a230f" stroke-width="7"/>
+        <path d="M236 250 L364 380 M364 250 L236 380 M300 250 V380" stroke="#3a230f" stroke-width="6"/>
+        <text x="300" y="228" text-anchor="middle" font-family="Alfa Slab One, Georgia, serif" font-size="22" fill="#ffd76a">GRANO DE ORO</text>
+      </g>
+      <!-- feed sacks -->
+      <g stroke="#3a230f" stroke-width="5">
+        <path d="M440 330 q-6 -50 10 -62 h44 q16 12 10 62 q-32 10 -64 0z" fill="#fff6dc"/>
+        <path d="M494 352 q-6 -50 10 -62 h44 q16 12 10 62 q-32 10 -64 0z" fill="#f4e2b4"/>
+        <path d="M452 268 l8 -10 m24 10 l-8 -10" />
+      </g>
+      <g fill="#3a230f"><ellipse cx="472" cy="305" rx="9" ry="13"/><ellipse cx="526" cy="327" rx="9" ry="13"/></g>
+      <!-- horse -->
+      <g fill="#6b3d17" stroke="#3a230f" stroke-width="4" stroke-linejoin="round">
+        <path d="M36 300 q10 -40 60 -40 h40 q16 -30 36 -44 l14 6 q-4 20 -14 34 q8 22 -6 44 v62 h-14 v-52 h-70 v52 h-14 v-56 q-16 -6 -32 -6z"/>
+      </g>
+      <path d="M170 220 q12 -14 2 -26 q-6 22 -26 30" fill="#3a230f"/>
+      <circle cx="166" cy="232" r="3.2" fill="#fff6dc"/>
+      <!-- dog -->
+      <g fill="#fbf1dc" stroke="#3a230f" stroke-width="4" stroke-linejoin="round">
+        <path d="M120 420 v-40 q0 -26 30 -26 h46 q6 -22 26 -22 q20 0 24 18 q6 6 -2 14 h-14 v16 q0 20 -14 26 v14 h-12 v-12 h-50 v12 h-12 v-12 q-10 0 -10 0z"/>
+        <path d="M216 334 q-14 4 -12 24 q12 -4 16 -18z" fill="#6b3d17"/>
+        <path d="M120 380 q-22 -6 -22 -30" fill="none"/>
+      </g>
+      <circle cx="232" cy="344" r="3.4" fill="#3a230f"/>
+      <!-- cat -->
+      <g fill="#3a230f">
+        <path d="M384 430 q-6 -40 20 -54 l-4 -24 l14 14 h14 l14 -14 l-4 24 q26 14 20 54z"/>
+        <path d="M458 428 q34 -4 26 -40" fill="none" stroke="#3a230f" stroke-width="7" stroke-linecap="round"/>
+      </g>
+      <circle cx="410" cy="382" r="3.4" fill="#ffd76a"/><circle cx="432" cy="382" r="3.4" fill="#ffd76a"/>
+      <!-- wheat -->
+      <g stroke="#3a230f" stroke-width="3" fill="#ffd76a">
+        <path d="M590 460 V330" fill="none"/><ellipse cx="584" cy="350" rx="5" ry="10"/><ellipse cx="596" cy="350" rx="5" ry="10"/><ellipse cx="584" cy="370" rx="5" ry="10"/><ellipse cx="596" cy="370" rx="5" ry="10"/><ellipse cx="590" cy="332" rx="4.5" ry="9"/>
+        <path d="M616 460 V350" fill="none"/><ellipse cx="610" cy="370" rx="5" ry="10"/><ellipse cx="622" cy="370" rx="5" ry="10"/><ellipse cx="616" cy="352" rx="4.5" ry="9"/>
+        <path d="M24 460 V360" fill="none"/><ellipse cx="18" cy="380" rx="5" ry="10"/><ellipse cx="30" cy="380" rx="5" ry="10"/><ellipse cx="24" cy="362" rx="4.5" ry="9"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<div class="facts">
+  <div class="wrap">
+    <div><b>1993</b>Más de 30 años en Baja California</div>
+    <div><b>Varias sucursales</b>En Tijuana y otros municipios del estado</div>
+    <div><b>Todas las especies</b>De mascotas a ganado</div>
+  </div>
+</div>
+
+<section id="servicios">
+  <div class="wrap">
+    <h2>Todo para tus animales, en un solo lugar</h2>
+    <p>Atención veterinaria y abastecimiento completo para el cuidado diario de tus mascotas y animales de granja.</p>
+    <div class="grid" id="services" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))"></div>
+  </div>
+</section>
+
+<section class="species" id="especies">
+  <div class="wrap">
+    <h2>Especies pequeñas y mayores</h2>
+    <p>Atendemos y surtimos tanto a quienes tienen una mascota en casa como a ranchos y productores.</p>
+    <div class="two">
+      <div class="panel">
+        <h3>Especies pequeñas</h3>
+        <p>Alimento, medicamentos y accesorios para la familia de cuatro patas (y de plumas).</p>
+        <ul><li>Perros</li><li>Gatos</li><li>Aves de ornato</li><li>Roedores</li><li>Peces</li></ul>
+      </div>
+      <div class="panel big">
+        <h3>Especies mayores</h3>
+        <p>Productos y medicamentos veterinarios para el campo, el rancho y la granja.</p>
+        <ul><li>Caballos</li><li>Bovinos</li><li>Cerdos</li><li>Borregos y cabras</li><li>Aves de corral</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="nosotros">
+  <div class="wrap">
+    <div class="stamp"><b>30+</b>años cuidando animales en Baja California</div>
+    <div>
+      <h2>Una empresa bajacaliforniana desde 1993</h2>
+      <p>Granero y Veterinaria El Grano de Oro, S.A. de C.V. nació en Tijuana con un propósito claro: el bienestar de los animales. Desde entonces nos especializamos en el abastecimiento de medicamentos, accesorios y alimento para especies pequeñas y mayores, con atención veterinaria en nuestras clínicas.</p>
+      <p>Hoy contamos con varias sucursales en Tijuana y hemos llegado a otros municipios del estado, siempre con el mismo trato cercano de un granero de barrio.</p>
+      <a class="btn alt" href="https://www.facebook.com/Graneroyveterinariaelgranodeoro" rel="noopener">Síguenos en Facebook</a>
+    </div>
+  </div>
+</section>
+
+<section class="branches" id="sucursales">
+  <div class="wrap">
+    <h2>Nuestras sucursales</h2>
+    <p>Visítanos en la sucursal más cercana. Te recomendamos llamar antes para confirmar horario y disponibilidad.</p>
+    <div class="grid" id="branchList"></div>
+  </div>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="wrap">
+    <div>
+      <h2>Horario</h2>
+      <table>
+        <tbody>
+          <tr><td>Lunes a sábado</td><td>8:00 – 19:00</td></tr>
+          <tr><td>Domingo</td><td>9:00 – 14:00</td></tr>
+        </tbody>
+      </table>
+      <p class="note">El horario puede variar por sucursal y en días festivos.</p>
+    </div>
+    <div>
+      <h2>Llámanos</h2>
+      <ul class="phones" id="phoneList"></ul>
+      <p class="note">¿Tienes una emergencia con tu animal? Llama antes de venir para que podamos recibirte.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© <span id="year">2026</span> Granero y Veterinaria El Grano de Oro, S.A. de C.V. · Tijuana, Baja California</div>
+    <a href="https://www.facebook.com/Graneroyveterinariaelgranodeoro" rel="noopener">Facebook</a>
+  </div>
+</footer>
+
+<script>
+{
+  const icon = {
+    vet: '<path d="M28 8v40M8 28h40" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>',
+    pill: '<rect x="6" y="18" width="44" height="20" rx="10" transform="rotate(-35 28 28)" fill="none" stroke="currentColor" stroke-width="5"/><path d="M22 20l12 16" stroke="currentColor" stroke-width="5"/>',
+    sack: '<path d="M14 50q-6-26 6-34h16q12 8 6 34q-14 4-28 0z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><path d="M20 16l-4-8m20 8l4-8" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>',
+    collar: '<circle cx="28" cy="26" r="16" fill="none" stroke="currentColor" stroke-width="6"/><circle cx="28" cy="46" r="7" fill="currentColor"/>',
+    hoof: '<path d="M12 46V26a16 16 0 0132 0v20h-10V30a6 6 0 00-12 0v16z" fill="currentColor"/>',
+    syringe: '<path d="M38 8l10 10M43 13L20 36l-6-6L37 7M14 30l-6 6 4 4 6-6M17 33l-9 15" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+  };
+  const services = [
+    ['vet', 'Atención veterinaria', 'Consulta y revisión para el bienestar de tus mascotas y animales.'],
+    ['syringe', 'Vacunas y desparasitación', 'Mantén al día la salud preventiva de tus animales.'],
+    ['pill', 'Medicamentos veterinarios', 'Surtido de medicamentos para especies pequeñas y mayores.'],
+    ['sack', 'Alimento', 'Alimento para mascotas y para ganado, aves y animales de granja.'],
+    ['collar', 'Accesorios', 'Collares, correas, camas, comederos y todo para su día a día.'],
+    ['hoof', 'Productos para el campo', 'Lo necesario para el cuidado de caballos y ganado.']
+  ];
+  document.getElementById('services').innerHTML = services.map(([i, t, d]) =>
+    `<div class="card"><svg viewBox="0 0 56 56" style="color:var(--red)" aria-hidden="true">${icon[i]}</svg><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+  const branches = [
+    ['Tijuana', 'Av. de la Constitución Norte', 'Av. de la Constitución Nte. 1717, C.P. 22055, Tijuana, B.C.'],
+    ['Tijuana', 'Zona Centro', 'C. Benito Juárez 2da 7014, Zona Centro, Tijuana, B.C.'],
+    ['Tijuana', 'Guadalupe Victoria', 'Calz. Guadalupe Victoria 22576, Punta Bandera, C.P. 22550, Tijuana, B.C.'],
+    ['Tecate', 'La Hacienda', 'Blvd. Benito Juárez (Libre Tijuana–Rosarito) #991, La Hacienda, Tecate, B.C.']
+  ];
+  document.getElementById('branchList').innerHTML = branches.map(([city, name, addr]) =>
+    `<div class="card"><span class="tag">${city}</span><h3>${name}</h3><p>${addr}</p><a class="map" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Grano de Oro ' + addr)}" rel="noopener">Cómo llegar →</a></div>`).join('');
+
+  const phones = [
+    ['664 638 5714', '+526646385714', 'Tijuana'],
+    ['664 687 1744', '+526646871744', 'Tijuana'],
+    ['665 521 2340', '+526655212340', 'Tecate']
+  ];
+  document.getElementById('phoneList').innerHTML = phones.map(([shown, tel, where]) =>
+    `<li><a href="tel:${tel}"><span>${shown}</span><small>${where}</small></a></li>`).join('');
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
