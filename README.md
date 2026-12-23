@@ -1,21 +1,26 @@
 # Granero y Veterinaria El Grano de Oro: sitio web
 
-Sitio de una sola página (HTML + CSS, sin dependencias de compilación). Abre `index.html` en el navegador o súbelo a cualquier hosting estático (GitHub Pages, Netlify, etc.).
+Sitio de una sola página (HTML + CSS, sin compilación), publicado con GitHub Pages:
+https://leticia-blkberry.github.io/grano-de-oro/
 
-## Fuentes de la información
+## Archivos
 
-La página de Facebook (facebook.com/Graneroyveterinariaelgranodeoro) no se pudo leer directamente, así que los datos vienen de directorios públicos (Apple Maps, EMIS, Vetty y resultados de búsqueda):
+- `index.html`: la página. Servicios, productos y sucursales están en arreglos al final del archivo, fáciles de editar.
+- `logo.webp`, `logo-sm.webp`, `logo.png`: logotipo oficial (recortado del archivo del sitio del negocio).
+- `favicon.png`, `apple-touch-icon.png`: íconos del navegador y del celular.
 
-- Fundada el 5 de marzo de 1993 en Tijuana, B.C. (S.A. de C.V.)
-- Descripción de Facebook: bienestar de las mascotas mediante atención veterinaria; abastecimiento de medicamentos, accesorios y alimento para especies pequeñas y mayores
-- Varias sucursales en Tijuana, con presencia en otros municipios del estado
+## Fuente de la información
 
-## Por confirmar con el negocio antes de publicar
+Sitio oficial: https://www.graneroyveterinariaelgranodeoro.com/ (Nosotros, Sucursales, Servicios, Contacto).
 
-- **Sucursales:** los directorios no coinciden en las direcciones. La de Tecate (Blvd. Benito Juárez #991, La Hacienda) podría ser otro negocio con el mismo nombre.
-- **Teléfonos:** 664 638 5714 y 664 687 1744 (Tijuana) y 665 521 2340 (Tecate). No se sabe qué número corresponde a cada sucursal.
-- **Horario:** una fuente dice lunes a sábado 8:00–19:00 y domingo 9:00–14:00, y otra dice entre semana 8:30–19:30.
-- **Servicios y especies:** vacunación y desparasitación, así como las listas de especies (roedores, peces, borregos, etc.), son suposiciones razonables, no datos confirmados.
-- **WhatsApp, correo y logotipo oficial:** no se encontraron. El logotipo y la ilustración actuales son provisionales.
+- WhatsApp: 664 123 66 90. Todos los botones de WhatsApp abren un chat con un mensaje inicial.
+- Correo: gvgranodeoro@gmail.com
+- Oficinas: Emiliano Zapata 2605, Ejido Chilpancingo, Tijuana, B.C.
+- 7 sucursales (Mariano Matamoros, Calle Segunda Centro, Calle Décima Centro, Cucapah, Benton, Rosarito, Tecate) y el Centro de Distribución (664 638 65 92)
 
-Los datos editables (servicios, sucursales, teléfonos) están en arreglos al final de `index.html`.
+## Por confirmar con el negocio
+
+- **Horarios:** el sitio oficial no los publica, así que la página pide llamar a la sucursal.
+- **Especies:** las listas de cada grupo (perros, gatos, caballos, etc.) son ejemplos; el sitio solo dice "pequeñas, medianas y grandes especies".
+- **Descripciones de servicios:** son textos breves redactados a partir de los nombres de los servicios.
+- **Facebook:** el sitio oficial enlaza a otra página (facebook.com/pages/Granero-el-Grano-De-Oro/1544861242430998); aquí se usa facebook.com/Graneroyveterinariaelgranodeoro.
